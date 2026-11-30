@@ -47,7 +47,9 @@ The HTML contains four `.popup-stage` blocks with nine messages each, 36 total.
 
 ---
 
-## 2. The countdown jumps back to 47 hours at 12-01 (A)
+## 2. The older countdown jumped back at 12-01 (A; fixed 11-30 16:53)
+
+> This section describes the version before 2026-11-30 16:53 CST. See [`hotfix-2026-11-30.md`](hotfix-2026-11-30.md).
 
 The initial target is `containerSwitchTime`; only after it is reached does the code switch to the CMS final end time:
 
@@ -73,7 +75,7 @@ Visible result:
 12-03 09:00:00    00:00:00 → redirect
 ```
 
-**Assessment:** The code behavior is certain; the intent is not. It may be an intentional “simulation reset/loop” beat, or a stage-switch timestamp mistakenly used as the countdown target.
+**Assessment:** The old behavior was certain; the intent was not. The 2026-11-30 16:53 CST update fixed `targetTime` to the final end time and removed the reset.
 
 ---
 

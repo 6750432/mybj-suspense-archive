@@ -47,7 +47,9 @@ var popupStageStartTimes = [
 
 ---
 
-## 2. 倒计时在 12-01 回跳到 47 小时（A）
+## 2. 旧版倒计时在 12-01 回跳到 47 小时（A；11-30 16:53 已修复）
+
+> 本节描述 2026-11-30 16:53 CST 之前的版本。更新见 [`hotfix-2026-11-30.md`](hotfix-2026-11-30.md)。
 
 初始目标为 `containerSwitchTime`，到点后才切换为 CMS 的最终结束时间：
 
@@ -73,7 +75,7 @@ var remainingSeconds = Math.max(0, Math.ceil((targetTime - currentServerTime) / 
 12-03 09:00:00    00:00:00 → redirect
 ```
 
-**判断**：代码行为确定；动机不确定。可能是“演算重启/循环”的叙事设计，也可能是阶段切换时间被误用为倒计时终点。
+**判断**：旧版代码行为确定；动机不确定。2026-11-30 16:53 的更新已固定 `targetTime` 为最终结束时间，回跳消失。
 
 ---
 

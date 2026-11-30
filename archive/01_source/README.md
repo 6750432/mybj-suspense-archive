@@ -6,7 +6,7 @@
 只保留：
 
 - `MANIFEST.txt`：原始抓取的 10 个主文件 + 合并文件的 MD5 清单；
-- `source_index.tsv`：每个主文件的原始 URL、字节数、MD5、用途；
+- `source_index.tsv`：每个主文件的原始 URL、字节数、MD5、用途；并追加 2026-11-30 16:53 hotfix 后的 PC/移动端 JS 哈希；
 - `excerpts/`：为复核关键机制而保留的短片段（倒计时回跳、CMS 配置、弹窗点击、时间回退、分享文案）。
 
 Only the hash manifest, URL/size/MD5 index, and short excerpts for the key mechanisms are retained. Full HTML/CSS/JS files are not included.

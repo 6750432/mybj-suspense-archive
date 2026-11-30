@@ -1,10 +1,10 @@
 # 本地倒计时复现 / Local countdown demo
 
-**不是官方源码镜像，也不包含官方美术。**  
-**Not a mirror of the official source, and no official art.**
+**不是官方源码镜像，也不包含官方美术；演示的是已修复前的回跳。**  
+**Not a mirror of the official source, no official art; it demonstrates the pre-fix reset.**
 
-这是一个独立的最小复现：只用原生 HTML/CSS/JS 复现 12-01 10:00 的倒计时回跳、Id → Ego 切换和“关不掉的错误弹窗”。  
-A minimal independent reproduction using only vanilla HTML/CSS/JS. It reproduces the 12-01 10:00 countdown reset, the Id → Ego switch, and the “error popups that cannot be closed” behavior.
+这是一个独立的最小复现：只用原生 HTML/CSS/JS 复现 **2026-11-30 16:53 之前**的 12-01 倒计时回跳、Id → Ego 切换和“关不掉的错误弹窗”。  
+A minimal independent reproduction using only vanilla HTML/CSS/JS. It reproduces the **pre-16:53** 12-01 countdown reset, the Id → Ego switch, and the “error popups that cannot be closed” behavior.
 
 ## 启动 / Run
 

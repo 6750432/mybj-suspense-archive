@@ -12,7 +12,7 @@
 
 Unofficial · non-commercial · research and commentary only
 
-[中文完整版](README.zh-CN.md) · [English](README.en.md) · [Findings 中文](docs/findings.zh-CN.md) · [Findings English](docs/findings.en.md) · [Demo](demo/README.md) · [Redaction](docs/redaction.md)
+[中文完整版](README.zh-CN.md) · [English](README.en.md) · [Findings 中文](docs/findings.zh-CN.md) · [Findings English](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md) · [Redaction](docs/redaction.md)
 
 </div>
 
@@ -32,11 +32,11 @@ A reproducible study of the public static page at `https://mybj.qq.com/act/suspe
 
 ## 五个核心发现 / Five key findings
 
-### 1. 倒计时会在 12-01 10:00 回跳到 47 小时
+### 1. 旧版倒计时会在 12-01 回跳，16:53 已修复
 
-The countdown resets at 12-01 10:00 and jumps back up to 47 hours.
+The older countdown reset at 12-01 10:00; it was fixed at 16:53.
 
-主 JS 先把目标设为 `containerSwitchTime`（12-01 10:00），到点后才切换为 CMS 的最终结束时间（12-03 09:00）。所以用户会看到：
+**2026-11-30 16:53 CST 之前**，主 JS 先把目标设为 `containerSwitchTime`（12-01 10:00），到点后才切换为 CMS 的最终结束时间（12-03 09:00）。旧版会看到：
 
 ```text
 12-01 09:59:59   00:00:01
@@ -45,9 +45,9 @@ The countdown resets at 12-01 10:00 and jumps back up to 47 hours.
 12-03 09:00:00   00:00:00 → 跳转
 ```
 
-这可能是故意的“演算重启/循环”叙事，也可能是把阶段切换时间误当成了倒计时终点。代码行为本身是确定的。
+2026-11-30 16:53 的更新已把目标固定为最终结束时间，回跳消失；现在打开官网应看到到 12-03 09:00 的连续倒计时。详见 [hotfix 记录](docs/hotfix-2026-11-30.md)。
 
-This may be an intentional “simulation reset” beat, or a stage-switch timestamp mistakenly used as the countdown target. The behavior itself is unambiguous.
+The hotfix removed this behavior; the target is now fixed to the final end time. See the [hotfix note](docs/hotfix-2026-11-30.md).
 
 ### 2. 36 段未来剧情，一开始就全部在 HTML 里
 
@@ -142,11 +142,11 @@ After about 4 seconds, the page jumps from `00:00:0x` to `47:00:00` and switches
 
 Demo 说明 / Demo notes:
 
-- 独立的最小复现，不是官方源码镜像；只复现回跳、阶段切换和弹窗行为。
+- 独立的最小复现，不是官方源码镜像；复现的是 **2026-11-30 16:53 之前**的回跳行为。
 - 纯 CSS 占位美术，无官方图片/视频/音频。
 - 原包没有视频/音频文件；官方素材请按 URL 索引自行获取。
 
-- A minimal independent reproduction, not a mirror of the official source; it reproduces the reset, stage switch, and popup behavior only.
+- A minimal independent reproduction, not a mirror of the official source; it reproduces the **pre-16:53** reset behavior.
 - Pure-CSS placeholder art; no official images/video/audio.
 - The original package has no video/audio files; fetch official assets via the URL index if needed.
 

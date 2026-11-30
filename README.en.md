@@ -4,7 +4,7 @@
 
 Unofficial and non-commercial. For technical research and commentary only.
 
-[中文](README.zh-CN.md) · [Home](README.md) · [Findings](docs/findings.en.md) · [Demo](demo/README.md)
+[中文](README.zh-CN.md) · [Home](README.md) · [Findings](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md)
 
 ---
 
@@ -36,7 +36,9 @@ Notes:
 
 ---
 
-## 3. Why the countdown jumps back to 47 hours
+## 3. Why the older countdown jumped back (fixed at 16:53 on 11-30)
+
+> This section describes the version **before 2026-11-30 16:53 CST**. See the [hotfix note](docs/hotfix-2026-11-30.md).
 
 The initial target in `pc_index.js` is not the final end time:
 
@@ -66,7 +68,7 @@ The visible result is:
 12-03 09:00:00    00:00:00 -> redirect
 ```
 
-It does not reach zero at 12-01 and restart; on the tick after `00:00:01`, it shows 47 hours. This may be an intentional “simulation reset” beat, or a stage-switch timestamp mistakenly used as the countdown target. The code behavior itself is certain.
+The 2026-11-30 16:53 CST hotfix fixed `targetTime` to the final end time and removed this reset; the live site now counts continuously to 12-03 09:00.
 
 ---
 
@@ -208,7 +210,7 @@ After about four seconds, the page jumps from `00:00:0x` to `47:00:00` and switc
 Demo positioning:
 
 - A minimal independent reproduction, not a mirror of the official source.
-- Reproduces only the 12-01 reset, Id/Ego switch, and error-popup behavior.
+- Reproduces the **pre-16:53** 12-01 reset, Id/Ego switch, and error-popup behavior.
 - Pure-CSS placeholder art; no official images/video/audio.
 - Fetch the full official source via the URLs in `source_index.tsv` if needed.
 

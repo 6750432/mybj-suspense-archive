@@ -4,7 +4,7 @@
 
 非官方、非商业，仅用于技术研究与评论。
 
-[English](README.en.md) · [仓库首页](README.md) · [证据与结论](docs/findings.zh-CN.md) · [Demo](demo/README.md)
+[English](README.en.md) · [仓库首页](README.md) · [证据与结论](docs/findings.zh-CN.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md)
 
 ---
 
@@ -37,7 +37,9 @@
 
 ---
 
-## 3. 倒计时为什么会回跳到 47 小时
+## 3. 旧版倒计时为什么会回跳（已于 11-30 16:53 修复）
+
+> 本节描述 **2026-11-30 16:53 CST 之前**的版本。更新记录见 [hotfix 文档](docs/hotfix-2026-11-30.md)。
 
 `pc_index.js` 的初始目标并不是最终结束时间：
 
@@ -68,7 +70,7 @@ var remainingSeconds = Math.max(0, Math.ceil((targetTime - currentServerTime) / 
 ```
 
 它不会在 12-01 走到 0 再重启，而是在 `00:00:01` 的下一 tick 直接跳到 47 小时。  
-这可能是故意的“演算重启/循环”叙事，也可能是把阶段切换时间误当成了倒计时终点；代码行为是确定的。
+2026-11-30 16:53 的更新已把 `targetTime` 固定为最终结束时间，这个回跳已消失；现在官网是到 12-03 09:00 的连续倒计时。
 
 ---
 
@@ -211,7 +213,7 @@ http://127.0.0.1:8765/?t=2026-12-01T09%3A59%3A56%2B08%3A00
 Demo 的定位：
 
 - 独立的最小复现，不是官方源码镜像；
-- 只复现 12-01 回跳、Id/Ego 切换和错误弹窗行为；
+- 复现的是 **2026-11-30 16:53 之前**的 12-01 回跳、Id/Ego 切换和错误弹窗行为；
 - 纯 CSS 占位美术，无官方图片/视频/音频；
 - 完整官方源码请按 `source_index.tsv` 的 URL 自行获取。
 
