@@ -1,0 +1,20 @@
+{
+  "_note": "Sanitized summary. Raw RDAP response and registrar contact details intentionally omitted.",
+  "subject": "[redacted-third-party-domain]",
+  "registration": "2002-06-23T05:40:38Z",
+  "expiration": "2031-06-23T05:45:49Z",
+  "last_changed": "2025-06-25T07:50:20Z",
+  "status": [
+    "client delete prohibited",
+    "client transfer prohibited",
+    "client update prohibited"
+  ],
+  "registrar": "[redacted]",
+  "nameservers": [
+    "[redacted]",
+    "[redacted]"
+  ],
+  "secureDNS": {
+    "delegationSigned": false
+  }
+}

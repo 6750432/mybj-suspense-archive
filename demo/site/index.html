@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>《命运扳机》悬念站 · 本地复现 Demo / Local Demo</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <div id="app" data-stage="1">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="hud">
+      <div class="kicker">LOCAL DEMO · PLACEHOLDER / 占位</div>
+      <h1>12-01 10:00 倒计时跳变<br><span>Countdown jump at 12-01 10:00</span></h1>
+      <div class="clock" id="clock">--</div>
+      <div class="note">Original logic · generated placeholder art · simulated time</div>
+      <button id="replay" type="button">重播 / Replay</button>
+    </header>
+
+    <main class="panel">
+      <div class="user">USER</div>
+      <div class="name" id="name">ID</div>
+      <div class="timer" aria-live="polite">
+        <div class="unit"><strong id="hh">00</strong><span>HOURS</span></div>
+        <div class="colon">:</div>
+        <div class="unit"><strong id="mm">00</strong><span>MINUTES</span></div>
+        <div class="colon">:</div>
+        <div class="unit"><strong id="ss">00</strong><span>SECONDS</span></div>
+      </div>
+      <div class="bar"><div class="fill" id="fill"></div><span id="pct">0%</span></div>
+      <div class="hint">点击页面任意位置触发错误弹窗 / Click anywhere to spawn error popups</div>
+    </main>
+
+    <div id="popups" aria-live="polite"></div>
+  </div>
+  <script src="demo.js"></script>
+</body>
+</html>

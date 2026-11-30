@@ -1,0 +1,19 @@
+# Local downloads of official assets (never commit these)
+local_assets/
+archive/02_assets/*.jpg
+archive/02_assets/*.jpeg
+archive/02_assets/*.png
+archive/02_assets/*.webp
+archive/02_assets/*.gif
+archive/02_assets/*.mp3
+archive/02_assets/*.wav
+archive/02_assets/*.mp4
+archive/02_assets/*.ttf
+
+# System / tooling
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
+node_modules/

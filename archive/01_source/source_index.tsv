@@ -1,0 +1,11 @@
+file	url	bytes	md5	note
+cmsslot.js	https://mybj.qq.com/_j/f/628bedf0-7f0c-4a13-ba7d-01b6ea056ccc/628bedf0-7f0c-4a13-ba7d-01b6ea056ccc.js	522	92366883712d535014c8f8a858f18bcb	CMS-injected countdown config
+svr_time.js	https://mybj.qq.com/_svr_time/cn/time.js	45	f80bf9c69cdc23bb2210faee0322d242	Legacy/decoy; commented out in HTML
+pc_index.html	https://mybj.qq.com/act/suspence/index.html	21363	4f28eeced30f6316f58f1819ffcf8fbd	Desktop page shell and 36 popup messages
+pc_index.js	https://mybj.qq.com/act/suspence/js/index.js	25190	7e1ad6b15cb0d5ee836f01149f26b3f3	Desktop countdown/stage/popup logic
+pc_index.css	https://mybj.qq.com/act/suspence/css/index.css	13012	74ef343e120fd1e958c7cb925f0e8ffd	Desktop layout
+pc_screenchange.js	https://mybj.qq.com/act/suspence/js/screenchange.js	2232	d085f08754b755a4045d94250650adee	Desktop scaling
+m_index.html	https://mybj.qq.com/act/suspence/m.html	14528	23e16ab72ec545645bf3c5279164dd04	Mobile page shell and 36 popup messages
+m_index.js	https://mybj.qq.com/act/suspence/js/index_m.js	33485	9b05552053bf2865a345edd876be5555	Mobile countdown/stage/popup logic
+m_index.css	https://mybj.qq.com/act/suspence/css/m.css	14861	d92cfe6f8e3d42d3c0d5a178813a2db7	Mobile layout
+m_screenchange.js	https://mybj.qq.com/act/suspence/js/screenchange_m.js	6480	41d39bc25e1f70461e1ff085ec7c2087	Mobile scaling

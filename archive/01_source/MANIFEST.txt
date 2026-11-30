@@ -1,0 +1,20 @@
+# Original capture hash manifest. The full source files are NOT mirrored in this repo.
+# 原始抓取哈希清单；本仓库不镜像完整源码文件。
+#
+《命运扳机》悬念站源码抓取清单
+抓取时间：2026-11-30 10:43 CST
+源站：https://mybj.qq.com/act/suspence/
+----------------------------------------
+92366883712d535014c8f8a858f18bcb  cmsslot.js
+f80bf9c69cdc23bb2210faee0322d242  svr_time.js
+4f28eeced30f6316f58f1819ffcf8fbd  pc_index.html
+7e1ad6b15cb0d5ee836f01149f26b3f3  pc_index.js
+74ef343e120fd1e958c7cb925f0e8ffd  pc_index.css
+d085f08754b755a4045d94250650adee  pc_screenchange.js
+23e16ab72ec545645bf3c5279164dd04  m_index.html
+9b05552053bf2865a345edd876be5555  m_index.js
+d92cfe6f8e3d42d3c0d5a178813a2db7  m_index.css
+41d39bc25e1f70461e1ff085ec7c2087  m_screenchange.js
+ac563eb0a6ff81b31e028074ed48867a  mybj_source_all.txt
+----------------------------------------
+131718 total
