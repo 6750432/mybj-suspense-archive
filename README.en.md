@@ -1,6 +1,6 @@
 # MYBJ Suspense Countdown Archive
 
-**Public static assets, countdown source review, and a runnable local demo**
+**Public source index, countdown review, and a runnable local demo**
 
 Unofficial and non-commercial. For technical research and commentary only.
 

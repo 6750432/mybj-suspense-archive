@@ -4,9 +4,9 @@
 
 ### MYBJ Suspense Countdown Archive
 
-**公开静态资源 · 倒计时源码复核 · 本地复现**
+**公开源码索引 · 倒计时复核 · 本地复现**
 
-**Public static assets · countdown source review · local demo**
+**Public source index · countdown review · local demo**
 
 非官方 · 非商业 · 仅用于技术研究与评论
 
