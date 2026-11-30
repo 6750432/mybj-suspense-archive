@@ -4,7 +4,7 @@
 
 Unofficial and non-commercial. For technical research and commentary only.
 
-[中文](README.zh-CN.md) · [Home](README.md) · [Findings](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md)
+[中文](README.zh-CN.md) · [Home](README.md) · [Findings](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Audio notes](docs/audio-notes.md) · [Demo](demo/README.md)
 
 ---
 

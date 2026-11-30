@@ -12,7 +12,7 @@
 
 Unofficial · non-commercial · research and commentary only
 
-[中文完整版](README.zh-CN.md) · [English](README.en.md) · [Findings 中文](docs/findings.zh-CN.md) · [Findings English](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md) · [Redaction](docs/redaction.md)
+[中文完整版](README.zh-CN.md) · [English](README.en.md) · [Findings 中文](docs/findings.zh-CN.md) · [Findings English](docs/findings.en.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md) · [Redaction](docs/redaction.md) · [Audio notes](docs/audio-notes.md)
 
 </div>
 

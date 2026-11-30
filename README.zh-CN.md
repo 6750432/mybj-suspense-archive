@@ -4,7 +4,7 @@
 
 非官方、非商业，仅用于技术研究与评论。
 
-[English](README.en.md) · [仓库首页](README.md) · [证据与结论](docs/findings.zh-CN.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [Demo](demo/README.md)
+[English](README.en.md) · [仓库首页](README.md) · [证据与结论](docs/findings.zh-CN.md) · [Hotfix](docs/hotfix-2026-11-30.md) · [BGM 说明](docs/audio-notes.md) · [Demo](demo/README.md)
 
 ---
 
